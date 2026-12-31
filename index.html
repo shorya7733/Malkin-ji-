@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malkin Ji 💗</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: #fff0f6;
+  color: #a83263;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 65px 15px 45px;
+  background: linear-gradient(135deg,#ffb6d2,#fff0f6);
+  border-radius: 0 0 45px 45px;
+}
+
+h1 {
+  font-size: 48px;
+  color: #d63384;
+}
+
+h2 {
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+section {
+  padding: 35px 20px;
+  margin: 20px 15px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px #f7c8da;
+}
+
+p {
+  line-height: 1.8;
+}
+
+button {
+  background: #ff69a6;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 13px 23px;
+  margin: 15px 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+.message {
+  display: none;
+  background: #fff0f6;
+  padding: 20px;
+  border-radius: 18px;
+  margin-top: 15px;
+  line-height: 1.9;
+  animation: appear .5s ease;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.gallery div {
+  background: #ffe0ed;
+  border-radius: 15px;
+  padding: 28px 5px;
+  font-size: 35px;
+}
+
+footer {
+  padding: 35px 15px;
+  background: #ffc1dc;
+  margin-top: 25px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  animation: floatUp 6s linear forwards;
+  z-index: 10;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎀 Malkin Ji 🎀</h1>
+  <p class="subtitle">
+    A Little World of Harshita 💗<br>
+    Made with pyaar by Little Hamsters 🐹
+  </p>
+</header>
+
+<section>
+  <h2>🌸 Welcome to Your World</h2>
+  <p>
+    Finally, Malkin Ji ki apni website ban hi gayi! 😂💗
+    <br><br>
+    Ye chhoti si website sirf ek special person ke liye hai.
+    Aur obviously, woh person aap ho, Harshita!
+    <br><br>
+    Toh madam, enjoy your little duniya! 🎀
+  </p>
+</section>
+
+<section>
+  <h2>💗 Why You're Special</h2>
+  <p>
+    🌷 Aapki smile is something special.<br>
+    🦋 Aapki personality is one of a kind.<br>
+    😂 Aapke drama ka koi competition nahi.<br>
+    💕 Aapki friendship genuinely matters.<br>
+    🎀 And simply, you're YOU!
+  </p>
+</section>
+
+<section>
+  <h2>🥹 A Little Message For You</h2>
+  <p>
+    Kuch log life mein aate hain aur
+    ordinary days ko bhi special bana dete hain.
+    Aap unhi logon mein se ek ho.
+    <br><br>
+    Kabhi hansi, kabhi pagalpan, kabhi random baatein...
+    Bas ye chhoti chhoti cheezein hi toh memories
+    ban jaati hain.
+    <br><br>
+    Hamesha khush rehna, Malkin Ji! 💗
+  </p>
+</section>
+
+<section>
+  <h2>📸 Our Memories</h2>
+  <p>
+    Abhi toh ye jagah khaali hai,
+    but soon yahan beautiful memories hongi! 🌸
+  </p>
+  <div class="gallery">
+    <div>📷</div>
+    <div>🌷</div>
+    <div>🧸</div>
+    <div>💗</div>
+  </div>
+</section>
+
+<section>
+  <h2>💌 A Secret Letter</h2>
+  <p>Madam, ek special message hai aapke liye!</p>
+  <button onclick="openLetter()">Open Your Letter 💌</button>
+
+  <div class="message" id="letter">
+    Dear Harshita,
+    <br><br>
+    Honestly, aap ek bahut special person ho.
+    Kabhi kabhi words kam pad jaate hain
+    to explain how much a friendship matters.
+    <br><br>
+    Thank you for all the smiles, random conversations
+    and beautiful memories.
+    <br><br>
+    Bas aise hi khush rehna aur apni pagal si
+    personality kabhi mat badalna! 😂
+    <br><br>
+    Lots of best wishes and friendship! 💗
+    <br><br>
+    - Little Hamsters 🐹
+  </div>
+</section>
+
+<section>
+  <h2>🎁 One Last Surprise</h2>
+  <p>Ready ho Malkin Ji? 👀</p>
+  <button onclick="surprise()">Click Here 🎀</button>
+
+  <div class="message" id="surprise">
+    👑 OFFICIAL ANNOUNCEMENT 👑
+    <br><br>
+    Harshita has officially been awarded
+    the title of MALKIN JI!
+    <br><br>
+    Lifetime membership approved.
+    No cancellation allowed! 😂💗
+    <br><br>
+    Stay happy, stay amazing! 🌸
+  </div>
+</section>
+
+<footer>
+  <h2>Made with 💗</h2>
+  <p>Created by Little Hamsters 🐹</p>
+  <p>Ek special dost ke liye, with lots of pyaar!</p>
+  <p style="margin-top:12px">© 2026 Malkin Ji</p>
+</footer>
+
+<script>
+
+function openLetter() {
+  document.getElementById("letter").style.display = "block";
+}
+
+function surprise() {
+  document.getElementById("surprise").style.display = "block";
+
+  for(let i=0; i<30; i++) {
+    createHeart();
+  }
+}
+
+function createHeart() {
+  let heart = document.createElement("div");
+
+  heart.className = "heart";
+  heart.innerHTML = ["💗","💕","🌸","🎀","🦋"][
+    Math.floor(Math.random()*5)
+  ];
+
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = "22px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+}
+
+setInterval(createHeart, 1500);
+
+</script>
+
+</body>
+</html>
